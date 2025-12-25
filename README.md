@@ -2,7 +2,7 @@
 ## Project Description:
 This project is a simple backend application built using Node.js and Express.
 It demonstrates how to create an HTTP server, define API routes, and implement basic CRUD (Create, Read, Update, Delete) operations using a JSON file (`data.json`) as storage.
-All API endpoints are tested using Postman.
+All API endpoints are tested using Postman.As for the future use, I will be continuing my project from FrontEnd online restaurant.I have added basic CRUD functions to help you navigate.
 
 ## How to Install Dependencies:
 1. Make sure Node.js is installed.
